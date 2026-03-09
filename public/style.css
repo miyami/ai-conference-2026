@@ -1,0 +1,152 @@
+:root {
+    --primary-color: #007bff;
+    --highlight-color: #ffc107;
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #333;
+    --muted-text: #6c757d;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #212529;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #adb5bd;
+    margin-top: 10px;
+}
+
+.search-container {
+    margin-top: 25px;
+}
+
+#categorySearch {
+    width: 80%;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    font-size: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.talk-card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s, border 0.3s, opacity 0.3s;
+    border-left: 5px solid var(--primary-color);
+    position: relative;
+}
+
+.talk-card.lunch {
+    border-left-color: #28a745;
+    background-color: #e9f7ef;
+    text-align: center;
+    font-weight: bold;
+}
+
+.talk-card.transition {
+    border-left: none;
+    background-color: transparent;
+    box-shadow: none;
+    padding: 5px 20px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: var(--muted-text);
+    font-style: italic;
+}
+
+.talk-time {
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.talk-title {
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+}
+
+.talk-speakers {
+    color: #495057;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.talk-categories {
+    margin-bottom: 15px;
+}
+
+.category-tag {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.talk-description {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.search-hint {
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+/* 突出显示样式 */
+.talk-card.highlight {
+    border: 3px solid var(--highlight-color);
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.4);
+    transform: scale(1.02);
+}
+
+.talk-card.dim {
+    opacity: 0.4;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    color: var(--muted-text);
+}
+
+@media (max-width: 600px) {
+    #categorySearch {
+        width: 100%;
+    }
+}
